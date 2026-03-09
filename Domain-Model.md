@@ -296,6 +296,9 @@ Represents insurance approval requests for medications or procedures.
 | Inheritance | Provider, ClinicalStaff, ClericalStaff all extend ApplicationUser |
 
 ---
+## ERD
+<img width="2196" height="1498" alt="Healix_Health_v2" src="https://github.com/user-attachments/assets/4cd4a34c-d1b3-4b7c-bc4e-59fb3bfcba62" />
+---
 
 ## Design Decisions
 
