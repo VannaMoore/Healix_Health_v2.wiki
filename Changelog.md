@@ -26,6 +26,12 @@ Each entry follows this format:
 - Completed Development Guidelines wiki page
 - Created Roadmap and Changelog wiki pages
 
+### [Phase 1 — Project Setup] — 2026-03-09
+- Scaffolded ASP.NET Core Web API project (HealixAPI)
+- Scaffolded xUnit test project (HealixAPI.Tests)
+- Created dev branch and pushed to GitHub
+- Confirmed API runs and Swagger is functional
+
 ---
 
 *Planned and in-progress work is tracked in the [Roadmap](./Roadmap).*
