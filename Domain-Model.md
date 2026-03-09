@@ -297,7 +297,8 @@ Represents insurance approval requests for medications or procedures.
 
 ---
 ## ERD
-<img width="2196" height="1498" alt="Healix_Health_v2" src="https://github.com/user-attachments/assets/4cd4a34c-d1b3-4b7c-bc4e-59fb3bfcba62" />
+<img width="1144" height="762" alt="image" src="https://github.com/user-attachments/assets/00343bff-b91e-4ace-b6d3-76fe71f0da66" />
+
 ---
 
 ## Design Decisions
